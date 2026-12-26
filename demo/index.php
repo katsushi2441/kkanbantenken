@@ -4,7 +4,7 @@ $base = is_file(__DIR__ . '/kkanbantenken_seido.php') ? __DIR__ : dirname((strin
 require $base . '/kkanbantenken_seido.php';
 function kt_disclaimer_lp(): string { return 'この台帳は、点検した人が見た範囲の記録です。看板が落ちないことの証明でも、条例に合っていることの判定でもありません。直すか・外すかを決めるのは、看板の持ち主です。'; }
 $url = 'https://proto.exbridge.jp/kkanbantenken/';
-$kapp = '';   // Kurage App Store の商品の番号
+$kapp = 'd509cdc392a39ce2';   // Kurage App Store の商品の番号
 $title = '看板の点検の管理システム｜看板台帳・屋外広告物の許可の更新期限・安全点検の記録と報告書（' . KT_NAME . '）';
 $desc = '看板会社のための、看板の点検の管理システムのデモです。店やビルの看板を1枚ずつ台帳にし、屋外広告物の許可の番号と期限、目で見る点検と有資格者の点検、傷みと直し、写真、次の点検の期限、お客様に出す報告書とCSVまで。自治体ごとに違う決まりは、表に入れて使います。';
 $share = '【' . KT_NAME . '】店やビルの看板を1枚ずつ台帳にし、許可の更新期限、安全点検の記録、直しの履歴、お客様への報告書までつなげるシステムのデモ。点検の間隔や資格は、自治体ごとに入れられます。';
