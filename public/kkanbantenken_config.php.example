@@ -1,0 +1,15 @@
+<?php
+/** 看板点検台帳 の設定。このファイルを kkanbantenken_config.php という名前で、kkanbantenken.php と同じ場所に置く。 */
+define('KT_ORG_NAME', '株式会社サンプル看板');          // 画面と報告書に出す会社の名前
+define('KT_ORG_TEL', '');                               // 報告書に出す電話番号
+define('KT_ORG_NOTE', '');                              // 報告書に出す屋外広告業の登録番号・資格など（書いたとおりに出す。空なら出さない）
+define('KT_SETUP_PASS', '');                            // 最初の1人を登録するときだけ使う合言葉。長いものを決めて書く。登録が済んだら消してよい
+
+// AI（MCP）の窓口。空なら窓口は閉じている（docs/02_ai_mcp.md）
+define('KT_API_TOKEN', '');
+// 写真・PDF の1ファイルの大きさの上限（MB）。サーバーの upload_max_filesize と post_max_size もあわせて確かめる
+define('KT_FILE_MAX_MB', 10);
+// 画面の色（初めは #2b5fb3）
+// define('KT_BRAND_COLOR', '#2b5fb3');
+// データの置き場（初めは kkanbantenken.php と同じ場所の kkanbantenken_data/。公開フォルダの外に置けるなら、そのほうが安全）
+// define('KT_DATA_DIR', __DIR__ . '/kkanbantenken_data');

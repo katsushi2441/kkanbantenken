@@ -1,0 +1,6 @@
+outputs/
+*.sqlite
+kkanbantenken_data/
+public/kkanbantenken_config.php
+__pycache__/
+.env
